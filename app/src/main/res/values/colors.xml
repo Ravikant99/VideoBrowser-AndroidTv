@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <color name="tvplus_white">#ffffff</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_16">#29FFFFFF</color>
+    <color name="black_16">#29000000</color>
+    <color name="black_58">#4D000000</color>
+    <color name="white_5">#0DFFFFFF</color>
+    <color name="white_35">#59FFFFFF</color>
+    <color name="transparent">#80FFFFFF</color>
+
+    <color name="appColor">#4A70E3</color>
+
+    <color name="appHighlightColor">@color/appColor</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="white_grey">#FAF9F6</color>
+    <color name="white_67">#ABFFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_20">#22FFFFFF</color>
+
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_95">#F2FFFFFF</color>
+    <color name="white_65">#A6FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="red_70">#B34B6FE2</color>
+    <color name="black_70">#B3000000</color>
+    <color name="black_75">#BF131315</color>
+    <color name="black_61">#CC000000</color>
+    <color name="black_67">#AB000000</color>
+    <color name="black_30">#4D000000</color>
+    <color name="black_40">#66000000</color>
+    <color name="black_49">#7D000000</color>
+    <color name="black_0">#00E6E3E3</color>
+    <color name="red">#DD0E0E</color>
+    <color name="sky_blue_tint">#2196F3</color>
+    <color name="grey">#40FFFFFF</color>
+    <color name="light_grey">#2A2A2A</color>
+    <color name="video_list_focus_boder_color">#2196F3</color>
+    <color name="list_focus_bg_color">#1A1A1A</color>
+
+
+</resources>

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VideoBrowser</string>
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_screen">Home Screen</string>
+    <string name="loading_videos">Loading videos...</string>
+    <string name="player_video_title">Video Title</string>
+    <string name="duration_genre">Duration | Genre</string>
+    <string name="video_thumbnail">Video Thumbnail</string>
+</resources>

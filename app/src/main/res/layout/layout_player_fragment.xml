@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/black">
+
+    <!-- ExoPlayer View -->
+    <androidx.media3.ui.PlayerView
+        android:id="@+id/playerView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+
+    <!-- Video Info Overlay -->
+    <LinearLayout
+        android:id="@+id/llPlayerTitle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#B3000000"
+        android:orientation="vertical">
+
+    <TextView
+        android:id="@+id/tvVideoTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/player_video_title"
+        android:textColor="@android:color/white"
+        android:textSize="@dimen/_18sp"
+        android:paddingTop="@dimen/_10dp"
+        android:layout_marginStart="@dimen/_10dp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/tvVideoInfo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="@dimen/_5dp"
+        android:layout_marginBottom="@dimen/_5dp"
+        android:text="@string/duration_genre"
+        android:layout_marginStart="@dimen/_10dp"
+        android:textColor="#AAAAAA"
+        android:textSize="@dimen/_18sp" />
+    </LinearLayout>
+</FrameLayout>

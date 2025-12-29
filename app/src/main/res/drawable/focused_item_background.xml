@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="@color/list_focus_bg_color" />
+    <stroke
+        android:width="@dimen/_3dp"
+        android:color="@color/video_list_focus_boder_color" />
+    <corners android:radius="@dimen/_12dp" />
+</shape>
+
